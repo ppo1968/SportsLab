@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SportsLab</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1417);--ink:light-dark(#0d2329,#e9f0f1);--mut:light-dark(#5d6b6f,#9fb0b4);--card:light-dark(#f2f5f5,#15232a);--rojo:#e03e26;--teal:#0d2329}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--teal);color:#fff;padding:22px 18px 18px}
+header h1{margin:0;font-size:34px;line-height:1.05;font-weight:700}header h1 span{font-weight:400;opacity:.75}
+header p{margin:6px 0 14px;color:#cfe0e3;font-size:15px}
+#q{width:100%;font-size:16px;padding:12px 14px;border-radius:12px;border:0;background:#ffffff1f;color:#fff}#q::placeholder{color:#cfe0e3}
+</style>
+<header><h1>SportsLab <span>móvil</span></h1><p>Toca un programa para abrirlo. Tócalo y luego «Create codespace». La primera vez tarda 2 o 3 minutos.</p><input id="q" type="search" placeholder="Buscar programa" aria-label="Buscar programa"></header>
+<style>
+main{max-width:1000px;margin:0 auto;padding:16px 14px 40px}
+h2{font-size:15px;color:var(--mut);font-weight:600;margin:18px 4px 10px}
+.rej{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:14px 10px}
+.app{display:grid;justify-items:center;gap:6px;text-decoration:none;color:var(--ink);text-align:center;font-size:12.5px;line-height:1.25;padding:4px 2px;border-radius:14px}
+.app:focus-visible{outline:3px solid var(--rojo)}
+.ico{width:62px;height:62px;border-radius:16px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:20px;box-shadow:0 2px 6px #0003}
+.app.no{opacity:.45;pointer-events:none}
+.app small{color:var(--mut);font-size:11px}
+.nota{margin-top:26px;background:var(--card);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--mut)}
+.nota b{color:var(--ink)}
+</style>
+<main><div id="lista"></div>
+<div class="nota"><b>Cómo instalar esta página en el iPhone:</b> en Safari, botón Compartir › «Añadir a pantalla de inicio».<br><b>Datos:</b> en la nube no se suben datos confidenciales; se trabaja con códigos o NID.<br><b>Se apaga solo</b> a los 30 minutos sin uso.</div></main>
+<script>
+{
+const L=[{"r": "SportsLab_03_FC_Reposo_Tiempo_Real_COLECTIVO", "n": "FC Reposo Tiempo Real COLECTIVO", "num": "03", "maestro": false, "ok": true}, {"r": "SportsLab_10_Isometric_Stability_Rev_2026_", "n": "Isometric Stability", "num": "10", "maestro": false, "ok": true}, {"r": "SportsLab_17_Catedra_Activ5", "n": "Cátedra Activ5", "num": "17", "maestro": false, "ok": true}, {"r": "SportsLab_17_Catedra_ActiveForce", "n": "Cátedra ActiveForce", "num": "17", "maestro": false, "ok": true}, {"r": "SportsLab_17_Catedra_Bruce", "n": "Cátedra Bruce", "num": "17", "maestro": false, "ok": true}, {"r": "SportsLab_17_Catedra_Core", "n": "Cátedra Core", "num": "17", "maestro": false, "ok": true}, {"r": "SportsLab_17_Catedra_Cuestionarios", "n": "Cátedra Cuestionarios", "num": "17", "maestro": false, "ok": true}, {"r": "SportsLab_17_Catedra_Equilibrio", "n": "Cátedra Equilibrio", "num": "17", "maestro": false, "ok": true}, {"r": "SportsLab_17_Catedra_Integracion", "n": "Cátedra Integracion", "num": "17", "maestro": false, "ok": true}, {"r": "SportsLab_17_Catedra_Lummic", "n": "Cátedra Lummic", "num": "17", "maestro": false, "ok": true}, {"r": "SportsLab_17_Catedra_Prension", "n": "Cátedra Prension", "num": "17", "maestro": false, "ok": true}, {"r": "SportsLab_17_Catedra_ROM", "n": "Cátedra ROM", "num": "17", "maestro": false, "ok": true}, {"r": "SportsLab_21_Sincronia", "n": "Sincronia", "num": "21", "maestro": false, "ok": true}, {"r": "SportsLab_23_Lector_WIMU", "n": "Lector WIMU", "num": "23", "maestro": false, "ok": true}, {"r": "SportsLab_24_Sprint_Camara", "n": "Sprint Camara", "num": "24", "maestro": false, "ok": true}, {"r": "SportsLab_30_Estudio_ELVIRA", "n": "Estudio ELVIRA", "num": "30", "maestro": false, "ok": true}, {"r": "SportsLab_31_Oposiciones_EF", "n": "Oposiciones EF", "num": "31", "maestro": false, "ok": true}, {"r": "SportsLab_34_Gestor_Proyectos", "n": "Gestor Proyectos", "num": "34", "maestro": false, "ok": true}, {"r": "SportsLab_36_Tareas", "n": "Tareas", "num": "36", "maestro": false, "ok": true}, {"r": "SportsLab_37_Validacion", "n": "Validacion", "num": "37", "maestro": false, "ok": true}, {"r": "SportsLab_39_Gad-7_marcha_TESIS_Carlos", "n": "Gad-7 marcha TESIS Carlos", "num": "39", "maestro": false, "ok": true}, {"r": "SportsLab_22_Datos_fichas", "n": "Datos fichas", "num": "22", "maestro": true, "ok": true}, {"r": "SportsLab_22_Desarrollo_Codigo", "n": "Desarrollo Codigo", "num": "22", "maestro": true, "ok": true}, {"r": "SportsLab_22_Ejercicios", "n": "Ejercicios", "num": "22", "maestro": true, "ok": true}, {"r": "SportsLab_22_GitHub", "n": "GitHub", "num": "22", "maestro": true, "ok": true}, {"r": "SportsLab_22_Imagen_corporativa", "n": "Imagen corporativa", "num": "22", "maestro": true, "ok": true}, {"r": "SportsLab_22_Sincronizacion_inerciales", "n": "Sincronizacion inerciales", "num": "22", "maestro": true, "ok": true}, {"r": "SportsLab_22_calidad_dato", "n": "calidad dato", "num": "22", "maestro": true, "ok": true}];
+const col=["#e03e26","#0d2329","#1d6fa5","#2a9d8f","#7a5cc4","#c98a00","#b8436b","#3a7d44"];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ini=n=>n.split(/\s+/).filter(w=>w.length>2||/\d/.test(w)).slice(0,2).map(w=>w[0]).join("").toUpperCase()||n.slice(0,2).toUpperCase();
+const app=(a,i)=>`<a class="app${a.ok?"":" no"}" href="https://codespaces.new/ppo1968/${encodeURIComponent(a.r)}?quickstart=1" target="_blank" rel="noopener"><span class="ico" style="background:${col[i%col.length]}">${esc(ini(a.n))}</span>${esc(a.n)}${a.ok?"":"<small>pronto</small>"}</a>`;
+function pintar(){const q=document.getElementById("q").value.toLowerCase().trim(),f=L.filter(a=>!q||a.n.toLowerCase().includes(q)||a.r.toLowerCase().includes(q));
+  const g=[["Programas",f.filter(a=>!a.maestro)],["Maestros",f.filter(a=>a.maestro)]];
+  document.getElementById("lista").innerHTML=g.filter(x=>x[1].length).map(([t,a])=>`<h2>${t}</h2><div class="rej">${a.map(app).join("")}</div>`).join("")||"<p>No hay ninguno con ese nombre.</p>"}
+document.getElementById("q").addEventListener("input",pintar);pintar();
+addEventListener("claude:export",e=>e.detail.setRows("#lista",L.map(a=>({Programa:a.n,Repositorio:a.r,Estado:a.ok?"listo":"pronto"}))));
+}
+</script></body></html>
